@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_black">#000000</color>
+    <color name="surface_card">#101010</color>
+    <color name="surface_elevated">#1A1A1A</color>
+    <color name="border_subtle">#2A2A2A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="text_muted">#666666</color>
+    <color name="accent_white">#FFFFFF</color>
+    <color name="accent_black">#000000</color>
+    <color name="status_active">#FFFFFF</color>
+    <color name="status_standby">#B0B0B0</color>
+    <color name="alert_bg">#FFFFFF</color>
+    <color name="alert_text">#000000</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">عدادي</string>
+    <string name="default_bike_name">دراجتي</string>
+    <string name="unit_kmh">كم/س</string>
+    <string name="unit_km">كم</string>
+    <string name="label_trip">الرحلة</string>
+    <string name="label_odometer">العداد الكلي</string>
+    <string name="label_max_speed">أعلى سرعة</string>
+    <string name="label_avg_speed">معدل السرعة</string>
+    <string name="btn_start_trip">ابدأ الرحلة</string>
+    <string name="btn_stop_trip">إيقاف وحفظ الرحلة</string>
+    <string name="label_auto_track">التتبع التلقائي بالخلفية</string>
+    <string name="label_history">سجل الرحلات</string>
+    <string name="label_settings">الإعدادات</string>
+    <string name="label_oil_service">تبديل الدهن</string>
+    <string name="btn_oil_reset">تم التبديل</string>
+</resources>

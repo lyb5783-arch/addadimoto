@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AddadiMoto" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/accent_white</item>
+        <item name="colorPrimaryVariant">@color/surface_elevated</item>
+        <item name="colorOnPrimary">@color/accent_black</item>
+        <item name="colorSecondary">@color/accent_white</item>
+        <item name="colorOnSecondary">@color/accent_black</item>
+        <item name="android:windowBackground">@color/bg_black</item>
+        <item name="android:colorBackground">@color/bg_black</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/bg_black</item>
+        <item name="android:navigationBarColor">@color/bg_black</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.AddadiMoto.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.AddadiMoto.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorPrimary">@color/accent_white</item>
+    </style>
+</resources>
